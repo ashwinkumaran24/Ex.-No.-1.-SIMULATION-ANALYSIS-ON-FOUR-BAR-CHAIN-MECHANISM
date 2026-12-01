@@ -2,7 +2,7 @@
 
 ## DATE: 
 
-## AIM:
+## AIM:To determine the acceleration of four bar linkages given, input is crank(ω2) and find the angular acceleration of coupler (α3) and rocker(α4).
 
 ###   To determine & simulate the displacement & velocity analysis for the given four bar chain mechanism. 
 
@@ -11,13 +11,11 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
 
 ## REQUIREMENTS:
-###  ●	Mech Analyzer software.
+###  ●	Virtual Labs Software
 ###  ●	Processor: Minimum 1.5 GHz
 ###  ●	RAM: Minimum 512 MB
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
 ###  ●	Dependencies: Microsoft .Net 2.0 framework
-###  ●	Mini Drafter.
-###  ●	Geometry instruments.
 
 ## PROCEDURE:
 ###   1. Draw a horizontal line AD of length 120 mm. 
