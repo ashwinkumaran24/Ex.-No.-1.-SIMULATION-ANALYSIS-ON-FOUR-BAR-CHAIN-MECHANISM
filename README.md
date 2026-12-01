@@ -61,15 +61,13 @@ Therefore, the given mechanism satisfies the Grashof condition.
 | r4 | 80 mm |
 | ω2 | 5 rad/s |
 
-![Variables](<img width="1002" height="478" alt="image" src="https://github.com/user-attachments/assets/7716e6e2-d62d-4781-ad53-b6a337889fce" />
-)
+![Variables](variables.png)
 
 ## OUTPUT:
 
 ### Position, Velocity and Acceleration Diagrams
 
-![Simulation Output](<img width="995" height="632" alt="image" src="https://github.com/user-attachments/assets/f916d4ee-cf17-4248-a150-2d5e3a388d69" />
-)
+![Simulation Output](output.png)
 
 ### Simulation Results:
 
